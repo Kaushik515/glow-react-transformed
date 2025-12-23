@@ -1,64 +1,50 @@
-# Glow - Plants & Seeds E-Commerce (MERN Stack Conversion)
+# Glow - Plants & Seeds (React Frontend)
 
-This project has been converted from a static HTML/CSS/JS website into a modern **MERN Stack** (MongoDB, Express, React, Node.js) application.
+This project is a modern **React application** converted from a static HTML/CSS/JS website. It showcases a beautiful, responsive user interface for a Plant & Seeds e-commerce store.
 
 ## 🚀 Architecture Overview
 
-The project is structured as a mono-repo containing both the frontend and backend:
+The project uses **Vite** + **React** for a blazing fast frontend experience.
 
 ```
 Glow-main/
-├── client/     # Frontend (React + Vite)
-├── server/     # Backend (Node.js + Express)
+├── client/     # Main React Application
 ```
 
 ## 🛠 Transformation Journey
 
-### Phase 1: React Conversion (Frontend)
-We successfully verified the original static site and migrated it to React:
-1.  **Initialized React App**: Used `Vite` to create a fast, modern React environment in the `client/` directory.
+We successfully migrated the original static site to React:
+1.  **React & Vite**: Initialized a modern development environment.
 2.  **Component Architecture**: Broken down the monolithic `index.html` into reusable React components:
-    *   `Header`: Navigation and Menu logic.
-    *   `Home`: Main Hero slider (Swiper.js).
-    *   `Banner`: Promotional images.
-    *   `Category`: Product categories.
-    *   `Product`: Product listings.
-    *   `Deal`: Daily deals with countdown timer logic.
-    *   `Contact`: Contact form and map.
-    *   `Footer`: Site footer.
-3.  **State Management**: Converted vanilla JS DOM manipulation (like the sticky header, mobile menu, and countdown timer) into **React Hooks** (`useState`, `useEffect`).
-4.  **Styling**: Ported vanilla CSS (`glowstyles.css`) into the React modular structure.
-
-### Phase 2: Backend Setup (In Progress)
-1.  **Server Initialization**: Set up `server/` with Express.js.
-2.  **Database Connection**: Configured MongoDB connection (Mongoose).
-3.  **API Structure**: Prepared for Product APIs to serve dynamic content.
+    *   `TopBar/Header`: Navigation and Menu logic.
+    *   `HomeSlider`: Main Hero sections using **Swiper.js**.
+    *   `ProductCard`: Reusable component for displaying plants.
+    *   `DealsSection`: Features dynamic countdown timer logic using **React Hooks**.
+    *   `ContactForm`: Interactive contact section.
+3.  **Modern State Management**: Converted legacy DOM manipulation (like sticky headers and mobile menus) into clean `useState` and `useEffect` hooks.
+4.  **Modular CSS**: Adapted the original `glowstyles.css` to work seamlessly with the component structure.
 
 ## 💻 How to Run Locally
 
 ### Prerequisites
 *   Node.js installed
-*   MongoDB installed (or use Atlas text connection string)
 
-### 1. Frontend (Client)
-Navigate to the client folder and start the development server:
-```bash
-cd client
-npm install
-npm run dev
-```
-The site will be available at user specified port (e.g., `http://localhost:5173`).
+### Steps
+1. Navigate to the client folder:
+   ```bash
+   cd client
+   ```
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+3. Start the development server:
+   ```bash
+   npm run dev
+   ```
+4. Open the link provided (usually `http://localhost:5173`) to view the site.
 
-### 2. Backend (Server)
-Navigate to the server folder and start the backend:
-```bash
-cd server
-npm install
-npm start
-```
-
-## 📋 Next Steps
-*   **Database Integration**: Move hardcoded products from React components into MongoDB.
-*   **API Development**: Build `GET /products` endpoints.
-*   **Authentication**: Add User Sign-up/Login.
-*   **Shopping Cart**: Implement persistent cart functionality.
+## 📋 Features
+*   **Responsive Design**: Fully functional on Mobile, Tablet, and Desktop.
+*   **Interactive UI**: Smooth sliders, hover effects, and sticky navigation.
+*   **Dynamic Components**: Data-driven component structure ready for future API integration.
